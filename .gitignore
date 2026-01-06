@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+
+user_session.session
+user_session.session-journal
+
+.env
+secrets.sh
+
